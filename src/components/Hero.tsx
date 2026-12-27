@@ -90,7 +90,7 @@ export default function Hero() {
             </div>
             <div className="glass-caption">
               <span>{PROFILE.name}</span>
-              <span>AI &amp; ML Developer</span>
+              <span>AI &amp; DS Developer</span>
             </div>
           </div>
         </div>

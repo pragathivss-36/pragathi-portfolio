@@ -6,7 +6,7 @@
 export const PROFILE = {
   name: 'Pragathi',
   fullNameOnCertificates: 'VSS Pragathi',
-  roleLabel: 'Computer Science · AI & Machine Learning',
+  roleLabel: 'Computer Science · AI & Data Science',
   heroImage: './images/pragathi-portrait.jpg',
   heroImageAlt: 'Portrait of Pragathi smiling against a textured concrete wall',
   aboutImage: './images/pragathi-full.jpg',
@@ -122,6 +122,41 @@ export const SKILL_GROUPS: SkillGroup[] = [
       {
         name: 'Convolutional Neural Networks (CNN)',
         context: 'Image classification architecture explored in the Brain MRI Scan project',
+      },
+      {
+        name: 'PyTorch',
+        context: 'Deep learning framework for tensor computation and neural network modeling',
+      },
+      {
+        name: 'Keras',
+        context: 'High-level neural network API used with the Brain MRI Scan model',
+      },
+      {
+        name: 'Generative AI (Gen AI)',
+        context: 'LLM integration and prompt-driven workflows explored in CareerCompass AI',
+      },
+    ],
+  },
+  {
+    index: '04',
+    category: 'Developer Tools',
+    summary: 'Backend frameworks, version control, and databases used in projects.',
+    items: [
+      {
+        name: 'FastAPI',
+        context: 'Python REST API framework powering the CareerCompass AI backend',
+      },
+      {
+        name: 'Git',
+        context: 'Version control for tracking code history and iterative development',
+      },
+      {
+        name: 'GitHub',
+        context: 'Repository hosting and project collaboration',
+      },
+      {
+        name: 'PostgreSQL',
+        context: 'Relational database configured with SQLAlchemy and Alembic migrations',
       },
     ],
   },
